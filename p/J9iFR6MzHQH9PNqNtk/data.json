@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-04T13:32:21.437254+00:00",
+  "generatedAt": "2026-12-04T13:33:19.452979+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 16,
-    "completed": 4,
-    "upcoming": 12,
+    "completed": 5,
+    "upcoming": 11,
     "cancelled": 0,
     "completionRate": 100,
-    "avgScore": 5.75,
-    "scoredCount": 4
+    "avgScore": 5.8,
+    "scoredCount": 5
   },
   "sessions": [
     {
@@ -114,11 +114,11 @@
       "duration": 120,
       "subject": "Toán",
       "topic": "chương 1.3",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
-      "completedContent": "",
-      "evaluation": "",
+      "status": "completed",
+      "score": 6,
+      "rating": "good",
+      "completedContent": "chương 1.3",
+      "evaluation": "Nghiêm túc hoàn thành đủ bài về nhà",
       "homework": "",
       "cancelReason": "",
       "cancelDetail": "",
