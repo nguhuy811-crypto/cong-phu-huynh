@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-04T13:36:05.605707+00:00",
+  "generatedAt": "2026-12-04T13:38:10.525643+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 16,
-    "completed": 6,
-    "upcoming": 10,
+    "completed": 7,
+    "upcoming": 9,
     "cancelled": 0,
     "completionRate": 100,
-    "avgScore": 5.67,
-    "scoredCount": 6
+    "avgScore": 5.64,
+    "scoredCount": 7
   },
   "sessions": [
     {
@@ -311,16 +311,16 @@
     {
       "id": "mww2gq2z_l7zky9",
       "date": "2026-12-04",
-      "time": "19:00",
-      "duration": 90,
+      "time": "16:00",
+      "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
-      "completedContent": "",
-      "evaluation": "",
-      "homework": "",
+      "topic": "Hỗ trợ bài tập trên lớp",
+      "status": "completed",
+      "score": 5.5,
+      "rating": "good",
+      "completedContent": "Củng cố lại kiến thức phần căn và cách làm bài",
+      "evaluation": "Cách trình bày còn yêu, hấp tấp không cẩn thận",
+      "homework": "không có",
       "cancelReason": "",
       "cancelDetail": "",
       "files": []
