@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-04T13:33:19.452979+00:00",
+  "generatedAt": "2026-12-04T13:36:05.605707+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 16,
-    "completed": 5,
-    "upcoming": 11,
+    "completed": 6,
+    "upcoming": 10,
     "cancelled": 0,
     "completionRate": 100,
-    "avgScore": 5.8,
-    "scoredCount": 5
+    "avgScore": 5.67,
+    "scoredCount": 6
   },
   "sessions": [
     {
@@ -224,19 +224,38 @@
     {
       "id": "mww0sv77_s8scg7",
       "date": "2026-12-01",
-      "time": "19:00",
+      "time": "16:00",
       "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
-      "completedContent": "",
-      "evaluation": "",
+      "topic": "chương 4.1",
+      "status": "completed",
+      "score": 5,
+      "rating": "good",
+      "completedContent": "kiến thức cơ bản của chương 4 và hình lớp 8",
+      "evaluation": "nghiêm túc, kiến thức còn yếu không chủ động làm phần khó",
       "homework": "",
       "cancelReason": "",
       "cancelDetail": "",
-      "files": []
+      "files": [
+        {
+          "id": "4ea8ba647e83478d",
+          "name": "Buoi_5_BTVN.pdf",
+          "type": "application/pdf",
+          "size": 101467,
+          "url": "./files/4ea8ba647e83478d.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/4ea8ba647e83478d.pdf",
+          "createdAt": "2026-12-04T13:35:57.314065+00:00"
+        },
+        {
+          "id": "b11fff141a6f4663",
+          "name": "Buoi_5_HS_Ly_thuyet_va_Bai_tap.pdf",
+          "type": "application/pdf",
+          "size": 314285,
+          "url": "./files/b11fff141a6f4663.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/b11fff141a6f4663.pdf",
+          "createdAt": "2026-12-04T13:35:59.955344+00:00"
+        }
+      ]
     },
     {
       "id": "mww0sv77_4y1lzt",
