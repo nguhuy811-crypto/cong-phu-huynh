@@ -34,7 +34,12 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
 [data-theme="dark"] .readonly-badge{color:#c7d2fe;}
 .topbar-actions{display:flex;align-items:center;gap:8px;}
 .btn-icon{width:38px;height:38px;border-radius:10px;border:1px solid var(--border);background:var(--bg2);color:var(--text2);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.15s;}
-.btn-icon:hover{background:var(--bg3);}
+.btn-refresh{height:38px;padding:0 12px;border-radius:10px;border:1px solid var(--border);background:var(--bg2);color:var(--text2);cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-family:inherit;font-size:.8rem;font-weight:600;transition:.15s;}
+.btn-refresh:hover{background:var(--bg3);color:var(--primary);}
+.btn-refresh:disabled{opacity:.6;cursor:wait;}
+.live-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:20px;font-size:.73rem;font-weight:600;background:var(--success-bg);color:#065f46;}
+[data-theme="dark"] .live-pill{color:#6ee7b7;}
+.live-dot{width:7px;height:7px;border-radius:50%;background:var(--success);display:inline-block;}
 .container{max-width:980px;margin:0 auto;padding:24px 20px 60px;}
 .hero{background:linear-gradient(135deg,#4f46e5 0%,#7c3aed 100%);color:white;border-radius:var(--radius);padding:26px;box-shadow:var(--shadow-md);margin-bottom:22px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;}
 .hero-avatar{width:68px;height:68px;border-radius:50%;background:rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:1.7rem;font-weight:800;flex-shrink:0;border:2px solid rgba(255,255,255,.35);}
@@ -104,7 +109,8 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-h
     <div class="brand"><i class="fas fa-graduation-cap"></i> Cổng Phụ Huynh</div>
     <span class="readonly-badge"><i class="fas fa-lock"></i> Chỉ xem (không chỉnh sửa)</span>
     <div class="topbar-actions">
-      <button class="btn-icon" onclick="loadParentData()" title="Làm mới dữ liệu"><i class="fas fa-sync-alt"></i></button>
+      <span class="live-pill" id="liveSyncBadge" style="display:none;"><span class="live-dot"></span> <span id="liveSyncText">Đã đồng bộ</span></span>
+      <button class="btn-refresh" id="btnRefresh" onclick="loadParentData(true)" title="Tải lại dữ liệu mới nhất"><i class="fas fa-sync-alt" id="refreshIcon"></i> Làm mới</button>
       <button class="btn-icon" onclick="toggleTheme()" title="Sáng/Tối"><i class="fas fa-moon" id="themeIcon"></i></button>
     </div>
   </div>
@@ -161,10 +167,41 @@ function getToken(){
   return new URLSearchParams(window.location.search).get('token')||'';
 }
 
-function renderFiles(files){
+function getGithubPagesInfo(){
+  const host=(window.location.hostname||'').toLowerCase();
+  if(!host.endsWith('.github.io'))return null;
+  const owner=host.slice(0,-'.github.io'.length);
+  const m=window.location.pathname.match(/^\/([^/]+)\/p\/([A-Za-z0-9_-]+)/);
+  if(!owner||!m)return null;
+  return{owner,repo:m[1],token:m[2],branch:'main'};
+}
+
+function decodeBase64Utf8(b64){
+  const clean=String(b64||'').replace(/\s+/g,'');
+  const bin=atob(clean);
+  const bytes=new Uint8Array(bin.length);
+  for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+  return new TextDecoder('utf-8').decode(bytes);
+}
+
+function resolveFileUrl(f,data){
+  const raw=f.url||'';
+  if(!raw)return'';
+  if(raw.startsWith('/api/'))return raw;
+  // If file was uploaded very recently (<3 min), GitHub Pages may still be deploying ./files/
+  // so use jsDelivr CDN URL (instant 0-second availability with proper PDF Content-Type!)
+  const cdn=f.cdnUrl||'';
+  if(cdn&&f.createdAt){
+    const ageMs=Date.now()-Date.parse(f.createdAt);
+    if(!isNaN(ageMs)&&ageMs>=0&&ageMs<180000)return cdn;
+  }
+  return raw;
+}
+
+function renderFiles(files,data){
   if(!files||!files.length)return'';
   return`<div class="files-wrap">${files.map(f=>{
-    const viewUrl=f.url||'';
+    const viewUrl=resolveFileUrl(f,data);
     const isApi=viewUrl.startsWith('/api/');
     const dlUrl=viewUrl?(isApi?(viewUrl+(viewUrl.includes('?')?'&':'?')+'download=1'):viewUrl):'';
     return`<div class="file-chip">
@@ -319,6 +356,20 @@ function renderPortal(data){
   <div class="footer-note">🔒 Trang thông tin chỉ xem dành cho Phụ huynh${data.generatedAt?' • Cập nhật: '+esc(new Date(data.generatedAt).toLocaleString('vi-VN')):''}</div>
   `;
 
+  if(data.expiresAt){
+    const expMs=Date.parse(data.expiresAt);
+    if(!isNaN(expMs)&&Date.now()>expMs){
+      renderError('Liên kết chia sẻ này đã hết hạn sử dụng. Vui lòng nhắn giáo viên gia hạn hoặc gửi lại liên kết mới.');
+      return;
+    }
+  }
+  const badge=document.getElementById('liveSyncBadge');
+  const badgeTxt=document.getElementById('liveSyncText');
+  if(badge&&badgeTxt&&data.generatedAt){
+    const dt=new Date(data.generatedAt);
+    badge.style.display='inline-flex';
+    badgeTxt.textContent='Cập nhật: '+dt.toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'})+' '+dt.toLocaleDateString('vi-VN');
+  }
   document.title=`Học tập - ${st.name||'Phụ huynh'}`;
   document.getElementById('app').innerHTML=html;
 }
@@ -332,23 +383,98 @@ function renderError(msg){
     </div>`;
 }
 
-async function loadParentData(){
-  const token=getToken();
-  const url=token?('/api/parent/'+encodeURIComponent(token)):('./data.json?v='+Date.now());
+let lastLoadedAt=0;
+
+async function fetchFromGithubApiLive(gh){
+  const apiUrl=`https://api.github.com/repos/${encodeURIComponent(gh.owner)}/${encodeURIComponent(gh.repo)}/contents/p/${encodeURIComponent(gh.token)}/data.json?ref=${encodeURIComponent(gh.branch)}&_=${Date.now()}`;
+  const res=await fetch(apiUrl,{cache:'no-store'});
+  if(res.status===404)return{revoked:true};
+  if(!res.ok)return null;
+  const json=await res.json();
+  if(!json||!json.content)return null;
+  const parsed=JSON.parse(decodeBase64Utf8(json.content));
+  return{data:parsed};
+}
+
+async function fetchFromStaticPages(){
+  const res=await fetch('./data.json?v='+Date.now(),{cache:'no-store'});
+  if(!res.ok)return{status:res.status,data:null};
+  const parsed=await res.json().catch(()=>null);
+  return{status:res.status,data:parsed};
+}
+
+async function loadParentData(isManual){
+  const btn=document.getElementById('btnRefresh');
+  const ico=document.getElementById('refreshIcon');
+  if(btn)btn.disabled=true;
+  if(ico)ico.classList.add('fa-spin');
   try{
-    const res=await fetch(url,{cache:'no-store'});
-    const data=await res.json().catch(()=>({}));
-    if(!res.ok){
-      renderError(data.error||'Liên kết chia sẻ không tồn tại hoặc giáo viên đã tắt chia sẻ.');
+    const token=getToken();
+    if(token){
+      const res=await fetch('/api/parent/'+encodeURIComponent(token)+'?_='+Date.now(),{cache:'no-store'});
+      const data=await res.json().catch(()=>({}));
+      if(!res.ok){
+        renderError(data.error||'Liên kết chia sẻ không tồn tại hoặc giáo viên đã tắt chia sẻ.');
+        return;
+      }
+      lastLoadedAt=Date.now();
+      renderPortal(data);
       return;
     }
-    renderPortal(data);
+
+    const gh=getGithubPagesInfo();
+    if(gh){
+      // Fetch GitHub API (instant 0-second live data) and static Pages (24/7 rate-limit-free fallback) in parallel
+      const [apiRes,staticRes]=await Promise.all([
+        fetchFromGithubApiLive(gh).catch(()=>null),
+        fetchFromStaticPages().catch(()=>({status:0,data:null}))
+      ]);
+      if(apiRes&&apiRes.revoked){
+        renderError('Liên kết chia sẻ đã bị tắt hoặc thay đổi. Vui lòng liên hệ giáo viên để nhận liên kết mới.');
+        return;
+      }
+      const dApi=apiRes&&apiRes.data?apiRes.data:null;
+      const dStatic=staticRes&&staticRes.data?staticRes.data:null;
+      let chosen=null;
+      if(dApi&&dStatic){
+        const tApi=Date.parse(dApi.generatedAt||'')||0;
+        const tStatic=Date.parse(dStatic.generatedAt||'')||0;
+        chosen=tApi>=tStatic?dApi:dStatic;
+      }else{
+        chosen=dApi||dStatic;
+      }
+      if(!chosen){
+        renderError('Liên kết chia sẻ không tồn tại hoặc giáo viên đã tắt chia sẻ.');
+        return;
+      }
+      lastLoadedAt=Date.now();
+      renderPortal(chosen);
+      return;
+    }
+
+    // Fallback for generic static hosting
+    const staticRes=await fetchFromStaticPages();
+    if(!staticRes.data){
+      renderError('Không tải được dữ liệu học tập. Vui lòng thử tải lại trang sau vài giây.');
+      return;
+    }
+    lastLoadedAt=Date.now();
+    renderPortal(staticRes.data);
   }catch(e){
-    renderError(token?'Không kết nối được tới máy chủ giáo viên. Vui lòng thử lại sau.':'Không tải được dữ liệu học tập. Vui lòng thử tải lại trang sau vài giây.');
+    renderError('Không kết nối được tới máy chủ. Vui lòng kiểm tra mạng và bấm Làm mới.');
+  }finally{
+    if(btn)btn.disabled=false;
+    if(ico)ico.classList.remove('fa-spin');
   }
 }
 
-loadParentData();
+document.addEventListener('visibilitychange',()=>{
+  if(!document.hidden&&Date.now()-lastLoadedAt>15000){
+    loadParentData(false);
+  }
+});
+
+loadParentData(false);
 </script>
 </body>
 </html>

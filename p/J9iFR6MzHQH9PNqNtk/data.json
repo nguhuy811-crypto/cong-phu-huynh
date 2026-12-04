@@ -1,6 +1,7 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-11-25T17:25:05.824264+00:00",
+  "generatedAt": "2026-12-04T13:20:56.589797+00:00",
+  "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
     "class": "9",
@@ -55,14 +56,18 @@
           "name": "Buoi_2_BTVN.pdf",
           "type": "application/pdf",
           "size": 69266,
-          "url": "./files/6e64a0bdca174014.pdf"
+          "url": "./files/6e64a0bdca174014.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/6e64a0bdca174014.pdf",
+          "createdAt": "2026-11-25T11:02:14.656978+00:00"
         },
         {
           "id": "7f377da27a5a44c1",
           "name": "Buoi_2_HS_Ly_thuyet_va_Bai_tap.pdf",
           "type": "application/pdf",
           "size": 157810,
-          "url": "./files/7f377da27a5a44c1.pdf"
+          "url": "./files/7f377da27a5a44c1.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/7f377da27a5a44c1.pdf",
+          "createdAt": "2026-11-25T11:02:14.692818+00:00"
         }
       ]
     },
@@ -87,14 +92,18 @@
           "name": "Buoi_3_BTVN.pdf",
           "type": "application/pdf",
           "size": 69161,
-          "url": "./files/4274edb9031b479e.pdf"
+          "url": "./files/4274edb9031b479e.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/4274edb9031b479e.pdf",
+          "createdAt": "2026-11-25T11:04:06.414968+00:00"
         },
         {
           "id": "df5bd87f20874892",
           "name": "Buoi_3_HS_Ly_thuyet_va_Bai_tap.pdf",
           "type": "application/pdf",
           "size": 160037,
-          "url": "./files/df5bd87f20874892.pdf"
+          "url": "./files/df5bd87f20874892.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/df5bd87f20874892.pdf",
+          "createdAt": "2026-11-25T11:04:13.173004+00:00"
         }
       ]
     },
@@ -119,14 +128,18 @@
           "name": "Buoi_4_BTVN.pdf",
           "type": "application/pdf",
           "size": 75855,
-          "url": "./files/21a74bc4a4ec4ad6.pdf"
+          "url": "./files/21a74bc4a4ec4ad6.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/21a74bc4a4ec4ad6.pdf",
+          "createdAt": "2026-11-25T11:07:12.906159+00:00"
         },
         {
           "id": "90586aec7a074304",
           "name": "Buoi_4_HS_Ly_thuyet_va_Bai_tap.pdf",
           "type": "application/pdf",
           "size": 177750,
-          "url": "./files/90586aec7a074304.pdf"
+          "url": "./files/90586aec7a074304.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/90586aec7a074304.pdf",
+          "createdAt": "2026-11-25T11:07:16.247626+00:00"
         }
       ]
     },
@@ -335,5 +348,29 @@
       "files": []
     }
   ],
-  "materials": []
+  "materials": [
+    {
+      "id": "mwytd4ef_77ak15",
+      "name": "lop 9",
+      "className": "9",
+      "note": "",
+      "createdAt": "2026-11-27",
+      "files": [
+        {
+          "id": "df220630d5d240cd",
+          "name": "Tài liệu dạy lớp 9.pdf",
+          "type": "application/pdf",
+          "size": 17573005,
+          "url": "./files/df220630d5d240cd.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/df220630d5d240cd.pdf",
+          "createdAt": "2026-11-27T10:03:19.968521+00:00"
+        }
+      ]
+    }
+  ],
+  "cloud": {
+    "owner": "nguhuy811-crypto",
+    "repo": "cong-phu-huynh",
+    "branch": "main"
+  }
 }
