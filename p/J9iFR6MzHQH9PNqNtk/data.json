@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-08T04:24:11.150295+00:00",
+  "generatedAt": "2026-12-08T16:48:21.067191+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 16,
-    "completed": 8,
-    "upcoming": 8,
+    "completed": 9,
+    "upcoming": 7,
     "cancelled": 0,
     "completionRate": 100,
-    "avgScore": 5.81,
-    "scoredCount": 8
+    "avgScore": 5.78,
+    "scoredCount": 9
   },
   "sessions": [
     {
@@ -282,16 +282,35 @@
       "time": "19:00",
       "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
+      "topic": "hình tròn 1",
+      "status": "completed",
+      "score": 5.5,
+      "rating": "good",
       "completedContent": "",
-      "evaluation": "",
-      "homework": "",
+      "evaluation": "yếu chx nắm chắc lý thuyết phần hình",
+      "homework": "đã hoàn thành",
       "cancelReason": "",
       "cancelDetail": "",
-      "files": []
+      "files": [
+        {
+          "id": "7ca959c91ad544e7",
+          "name": "Chuong_5_BTVN.pdf",
+          "type": "application/pdf",
+          "size": 160205,
+          "url": "./files/7ca959c91ad544e7.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/7ca959c91ad544e7.pdf",
+          "createdAt": "2026-12-08T16:48:13.461670+00:00"
+        },
+        {
+          "id": "316c8bef5dfd44de",
+          "name": "Chuong_5_HS_Ly_thuyet_va_Bai_tap.pdf",
+          "type": "application/pdf",
+          "size": 618234,
+          "url": "./files/316c8bef5dfd44de.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/316c8bef5dfd44de.pdf",
+          "createdAt": "2026-12-08T16:48:15.868691+00:00"
+        }
+      ]
     },
     {
       "id": "mww0sv77_7cl6gs",
