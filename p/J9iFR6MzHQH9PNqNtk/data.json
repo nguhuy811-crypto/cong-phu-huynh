@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-04T13:39:10.717980+00:00",
+  "generatedAt": "2026-12-08T04:24:11.150295+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 16,
-    "completed": 7,
-    "upcoming": 9,
+    "completed": 8,
+    "upcoming": 8,
     "cancelled": 0,
     "completionRate": 100,
-    "avgScore": 5.64,
-    "scoredCount": 7
+    "avgScore": 5.81,
+    "scoredCount": 8
   },
   "sessions": [
     {
@@ -176,16 +176,35 @@
       "time": "19:00",
       "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
+      "topic": "chương 4.2",
+      "status": "completed",
+      "score": 7,
+      "rating": "good",
       "completedContent": "",
-      "evaluation": "",
-      "homework": "",
+      "evaluation": "tiếp thu nhanh hiểu bài",
+      "homework": "đã làm",
       "cancelReason": "",
       "cancelDetail": "",
-      "files": []
+      "files": [
+        {
+          "id": "52bd02313da54df0",
+          "name": "Buoi_6_HS_Ly_thuyet_va_Bai_tap.pdf",
+          "type": "application/pdf",
+          "size": 218335,
+          "url": "./files/52bd02313da54df0.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/52bd02313da54df0.pdf",
+          "createdAt": "2026-12-08T04:23:57.938778+00:00"
+        },
+        {
+          "id": "7cc3fec8a9be475d",
+          "name": "Buoi_6_BTVN.pdf",
+          "type": "application/pdf",
+          "size": 65283,
+          "url": "./files/7cc3fec8a9be475d.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/7cc3fec8a9be475d.pdf",
+          "createdAt": "2026-12-08T04:24:00.459484+00:00"
+        }
+      ]
     },
     {
       "id": "mww0s56b_pbf5kf",
