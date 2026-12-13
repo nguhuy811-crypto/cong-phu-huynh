@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-08T16:48:21.067191+00:00",
+  "generatedAt": "2026-12-13T12:57:17.398363+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -378,7 +378,17 @@
       "homework": "",
       "cancelReason": "",
       "cancelDetail": "",
-      "files": []
+      "files": [
+        {
+          "id": "e74fee2420bb4671",
+          "name": "Chuong_5_HS_Ly_thuyet_va_Bai_tap.pdf",
+          "type": "application/pdf",
+          "size": 618234,
+          "url": "./files/e74fee2420bb4671.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/e74fee2420bb4671.pdf",
+          "createdAt": "2026-12-13T12:57:13.711376+00:00"
+        }
+      ]
     },
     {
       "id": "mww2gq2z_ncknru",
