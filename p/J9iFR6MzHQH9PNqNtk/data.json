@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-13T12:57:17.398363+00:00",
+  "generatedAt": "2026-12-13T12:57:24.571669+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -387,6 +387,15 @@
           "url": "./files/e74fee2420bb4671.pdf",
           "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/e74fee2420bb4671.pdf",
           "createdAt": "2026-12-13T12:57:13.711376+00:00"
+        },
+        {
+          "id": "39d51eacbcc54f53",
+          "name": "Chuong_5_BTVN.pdf",
+          "type": "application/pdf",
+          "size": 160205,
+          "url": "./files/39d51eacbcc54f53.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/39d51eacbcc54f53.pdf",
+          "createdAt": "2026-12-13T12:57:18.147404+00:00"
         }
       ]
     },
