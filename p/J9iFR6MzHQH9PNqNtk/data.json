@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-13T12:57:24.571669+00:00",
+  "generatedAt": "2026-12-13T12:58:26.005118+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 16,
-    "completed": 9,
-    "upcoming": 7,
+    "completed": 10,
+    "upcoming": 6,
     "cancelled": 0,
     "completionRate": 100,
-    "avgScore": 5.78,
-    "scoredCount": 9
+    "avgScore": 5.7,
+    "scoredCount": 10
   },
   "sessions": [
     {
@@ -366,16 +366,16 @@
     {
       "id": "mww2gq2z_5npfi3",
       "date": "2026-12-11",
-      "time": "19:00",
-      "duration": 90,
+      "time": "17:00",
+      "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
-      "completedContent": "",
-      "evaluation": "",
-      "homework": "",
+      "topic": "hình tròn 2",
+      "status": "completed",
+      "score": 5,
+      "rating": "average",
+      "completedContent": "Yếu lý thuyết - Đã nắm được cách làm câu a hình",
+      "evaluation": "Ổn",
+      "homework": "Đã hoàn thành",
       "cancelReason": "",
       "cancelDetail": "",
       "files": [
