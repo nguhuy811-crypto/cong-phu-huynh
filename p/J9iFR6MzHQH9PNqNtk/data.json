@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-16T08:14:50.673542+00:00",
+  "generatedAt": "2026-12-16T08:15:41.084644+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 16,
-    "completed": 10,
-    "upcoming": 6,
+    "completed": 11,
+    "upcoming": 5,
     "cancelled": 0,
     "completionRate": 100,
-    "avgScore": 5.7,
-    "scoredCount": 10
+    "avgScore": 5.68,
+    "scoredCount": 11
   },
   "sessions": [
     {
@@ -212,13 +212,13 @@
       "time": "19:00",
       "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
+      "topic": "ôn luyện ck",
+      "status": "completed",
+      "score": 5.5,
+      "rating": "good",
       "completedContent": "",
-      "evaluation": "",
-      "homework": "",
+      "evaluation": "yếu hình đại oke",
+      "homework": "đã hoàn thành",
       "cancelReason": "",
       "cancelDetail": "",
       "files": [
