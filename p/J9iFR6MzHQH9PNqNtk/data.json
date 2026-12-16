@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-13T12:58:26.005118+00:00",
+  "generatedAt": "2026-12-16T08:14:43.745035+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -221,7 +221,17 @@
       "homework": "",
       "cancelReason": "",
       "cancelDetail": "",
-      "files": []
+      "files": [
+        {
+          "id": "4d31335c0fef4ca1",
+          "name": "02_BTVN_HS.pdf",
+          "type": "application/pdf",
+          "size": 81995,
+          "url": "./files/4d31335c0fef4ca1.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/4d31335c0fef4ca1.pdf",
+          "createdAt": "2026-12-16T08:14:39.966305+00:00"
+        }
+      ]
     },
     {
       "id": "mww0s56b_11krjx",
