@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-22T15:31:43.954059+00:00",
+  "generatedAt": "2026-12-22T15:32:05.527565+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -11,9 +11,9 @@
   "stats": {
     "totalSessions": 16,
     "completed": 12,
-    "upcoming": 4,
-    "cancelled": 0,
-    "completionRate": 100,
+    "upcoming": 3,
+    "cancelled": 1,
+    "completionRate": 92,
     "avgScore": 5.71,
     "scoredCount": 12
   },
@@ -444,14 +444,14 @@
       "duration": 90,
       "subject": "Toán",
       "topic": "",
-      "status": "upcoming",
+      "status": "cancelled",
       "score": null,
       "rating": null,
       "completedContent": "",
       "evaluation": "",
       "homework": "",
-      "cancelReason": "",
-      "cancelDetail": "",
+      "cancelReason": "Học sinh vắng",
+      "cancelDetail": "Học sinh xin nghỉ sau thi",
       "files": []
     },
     {
