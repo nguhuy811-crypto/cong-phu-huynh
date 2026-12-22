@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-22T15:32:52.463476+00:00",
+  "generatedAt": "2026-12-22T15:33:46.827004+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 16,
-    "completed": 13,
-    "upcoming": 2,
+    "completed": 14,
+    "upcoming": 1,
     "cancelled": 1,
     "completionRate": 93,
-    "avgScore": 5.73,
-    "scoredCount": 13
+    "avgScore": 5.71,
+    "scoredCount": 14
   },
   "sessions": [
     {
@@ -370,19 +370,38 @@
     {
       "id": "mww0sv77_0if5eh",
       "date": "2026-12-22",
-      "time": "19:00",
+      "time": "19:15",
       "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
-      "completedContent": "",
-      "evaluation": "",
+      "topic": "chương 6.1",
+      "status": "completed",
+      "score": 5.5,
+      "rating": "good",
+      "completedContent": "mở đầu về x^2",
+      "evaluation": "ổn",
       "homework": "",
       "cancelReason": "",
       "cancelDetail": "",
-      "files": []
+      "files": [
+        {
+          "id": "57e5dc2887ed4295",
+          "name": "Chuong_6.1_BTVN.pdf",
+          "type": "application/pdf",
+          "size": 117309,
+          "url": "./files/57e5dc2887ed4295.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/57e5dc2887ed4295.pdf",
+          "createdAt": "2026-12-22T15:33:38.107635+00:00"
+        },
+        {
+          "id": "b062f8801e354466",
+          "name": "Chuong_6.1_HS_Ly_thuyet_va_Bai_tap.pdf",
+          "type": "application/pdf",
+          "size": 315703,
+          "url": "./files/b062f8801e354466.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/b062f8801e354466.pdf",
+          "createdAt": "2026-12-22T15:33:41.804016+00:00"
+        }
+      ]
     },
     {
       "id": "mww2gq2z_l7zky9",
