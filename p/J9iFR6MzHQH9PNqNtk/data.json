@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-16T08:15:41.084644+00:00",
+  "generatedAt": "2026-12-22T15:31:43.954059+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 16,
-    "completed": 11,
-    "upcoming": 5,
+    "completed": 12,
+    "upcoming": 4,
     "cancelled": 0,
     "completionRate": 100,
-    "avgScore": 5.68,
-    "scoredCount": 11
+    "avgScore": 5.71,
+    "scoredCount": 12
   },
   "sessions": [
     {
@@ -333,20 +333,39 @@
     },
     {
       "id": "mww0sv77_7cl6gs",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "time": "19:00",
       "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
-      "completedContent": "",
-      "evaluation": "",
-      "homework": "",
+      "topic": "ôn luyện ck",
+      "status": "completed",
+      "score": 6,
+      "rating": "good",
+      "completedContent": "2 đề thi thử",
+      "evaluation": "ổn",
+      "homework": "hoàn thành",
       "cancelReason": "",
       "cancelDetail": "",
-      "files": []
+      "files": [
+        {
+          "id": "46cd75a7305a41c2",
+          "name": "04_De_Minh_hoa_So_2_HS.pdf",
+          "type": "application/pdf",
+          "size": 109124,
+          "url": "./files/46cd75a7305a41c2.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/46cd75a7305a41c2.pdf",
+          "createdAt": "2026-12-22T15:31:35.752841+00:00"
+        },
+        {
+          "id": "51121c154ec84999",
+          "name": "03_De_Minh_hoa_So_1_HS.pdf",
+          "type": "application/pdf",
+          "size": 105622,
+          "url": "./files/51121c154ec84999.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/51121c154ec84999.pdf",
+          "createdAt": "2026-12-22T15:31:38.862969+00:00"
+        }
+      ]
     },
     {
       "id": "mww0sv77_0if5eh",
