@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-22T15:39:44.952763+00:00",
+  "generatedAt": "2026-12-26T12:48:44.331397+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 18,
-    "completed": 14,
-    "upcoming": 3,
+    "completed": 15,
+    "upcoming": 2,
     "cancelled": 1,
-    "completionRate": 93,
-    "avgScore": 5.71,
-    "scoredCount": 14
+    "completionRate": 94,
+    "avgScore": 5.73,
+    "scoredCount": 15
   },
   "sessions": [
     {
@@ -476,19 +476,38 @@
     {
       "id": "mww2gq2z_903qh8",
       "date": "2026-12-25",
-      "time": "19:00",
-      "duration": 90,
+      "time": "19:15",
+      "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
+      "topic": "chương 6.2",
+      "status": "completed",
+      "score": 6,
+      "rating": "good",
       "completedContent": "",
       "evaluation": "",
-      "homework": "",
+      "homework": "đã hoàn thành",
       "cancelReason": "",
       "cancelDetail": "",
-      "files": []
+      "files": [
+        {
+          "id": "b028bc7de1c94c46",
+          "name": "Chuong_6.2_BTVN.pdf",
+          "type": "application/pdf",
+          "size": 104856,
+          "url": "./files/b028bc7de1c94c46.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/b028bc7de1c94c46.pdf",
+          "createdAt": "2026-12-26T12:25:43.503229+00:00"
+        },
+        {
+          "id": "1e8452bbc3884f0e",
+          "name": "Chuong_6.2_HS_Ly_thuyet_va_Bai_tap.pdf",
+          "type": "application/pdf",
+          "size": 309907,
+          "url": "./files/1e8452bbc3884f0e.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/1e8452bbc3884f0e.pdf",
+          "createdAt": "2026-12-26T12:25:48.185993+00:00"
+        }
+      ]
     },
     {
       "id": "mxyvdlcl_qncgcz",
