@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-26T12:48:44.331397+00:00",
+  "generatedAt": "2026-12-28T15:14:17.763182+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 18,
-    "completed": 15,
-    "upcoming": 2,
+    "completed": 16,
+    "upcoming": 1,
     "cancelled": 1,
     "completionRate": 94,
-    "avgScore": 5.73,
-    "scoredCount": 15
+    "avgScore": 5.75,
+    "scoredCount": 16
   },
   "sessions": [
     {
@@ -512,16 +512,16 @@
     {
       "id": "mxyvdlcl_qncgcz",
       "date": "2026-12-28",
-      "time": "18:00",
-      "duration": 90,
+      "time": "19:15",
+      "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
+      "topic": "bài 19-20",
+      "status": "completed",
+      "score": 6,
+      "rating": "good",
       "completedContent": "",
       "evaluation": "",
-      "homework": "",
+      "homework": "tương đối",
       "cancelReason": "",
       "cancelDetail": "",
       "files": []
