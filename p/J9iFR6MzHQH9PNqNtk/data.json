@@ -1,6 +1,6 @@
 {
   "readOnly": true,
-  "generatedAt": "2026-12-28T15:14:17.763182+00:00",
+  "generatedAt": "2026-12-29T14:28:05.702640+00:00",
   "expiresAt": "",
   "student": {
     "name": "Đức Tâm",
@@ -10,12 +10,12 @@
   },
   "stats": {
     "totalSessions": 18,
-    "completed": 16,
-    "upcoming": 1,
+    "completed": 17,
+    "upcoming": 0,
     "cancelled": 1,
     "completionRate": 94,
-    "avgScore": 5.75,
-    "scoredCount": 16
+    "avgScore": 5.82,
+    "scoredCount": 17
   },
   "sessions": [
     {
@@ -529,19 +529,38 @@
     {
       "id": "mxyvdmmd_72th7z",
       "date": "2026-12-29",
-      "time": "18:00",
-      "duration": 90,
+      "time": "19:10",
+      "duration": 120,
       "subject": "Toán",
-      "topic": "",
-      "status": "upcoming",
-      "score": null,
-      "rating": null,
+      "topic": "tổng kết kthuc 19 20",
+      "status": "completed",
+      "score": 7,
+      "rating": "good",
       "completedContent": "",
-      "evaluation": "",
-      "homework": "",
+      "evaluation": "tiếp thu nhanh",
+      "homework": "đã hoàn thành",
       "cancelReason": "",
       "cancelDetail": "",
-      "files": []
+      "files": [
+        {
+          "id": "fff30294f83c4de5",
+          "name": "Chuong_6.3_BTVN.pdf",
+          "type": "application/pdf",
+          "size": 124190,
+          "url": "./files/fff30294f83c4de5.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/fff30294f83c4de5.pdf",
+          "createdAt": "2026-12-29T14:27:57.116378+00:00"
+        },
+        {
+          "id": "e050d8d49cc147df",
+          "name": "Chuong_6.3_HS_Ly_thuyet_va_Bai_tap.pdf",
+          "type": "application/pdf",
+          "size": 283431,
+          "url": "./files/e050d8d49cc147df.pdf",
+          "cdnUrl": "https://cdn.jsdelivr.net/gh/nguhuy811-crypto/cong-phu-huynh@main/p/J9iFR6MzHQH9PNqNtk/files/e050d8d49cc147df.pdf",
+          "createdAt": "2026-12-29T14:28:00.436344+00:00"
+        }
+      ]
     }
   ],
   "materials": [
